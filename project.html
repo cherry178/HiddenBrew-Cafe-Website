@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffeee Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-mug-hot logo-icon"></i>
+                <div class="logo-text">Hidden<span>Brew</span></div>
+              
+            </a>
+            <nav class="navbar">
+                <ul> 
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <div class="fa-solid fa-magnifying-glass" id="search-btn"></div>
+                <div class="fa-solid fa-bars" id="menu-btn"></div>
+            </div>
+
+            <div class="search-form">
+                <input type="search" id="search-box" placeholder="Search here...">
+                <label for="search-box" class="fa-solid fa-magnifying-glass"></label>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-subtitle">
+                    <i class="fa-solid fa-seedling"></i>Pure Beans, Pure Flavor
+                </div>
+                <h1 class="hero-title">Brewed Bliss  <br><span>Refined in Every Sip</span></h1>
+                <p class="hero-text">Discover the perfect cup with our carefully selected beans and expert brewing techniques.Experience the art of coffee in every cup.Every sip tells a story of quality and care.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary" id="explore-btn">Explore Our Blends</a>
+                    <a href="#contact" class="btn btn-secondary" id="visit-btn">Visit Our Cafe</a>
+                </div>
+            </div>
+                <img src="https://images.unsplash.com/photo-1593203807007-2439c613d615?q=80&w=988&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="370px">
+        </div>
+    </section>
+
+<section class="about" id="about">
+    <div class="container">
+        <div class="section-header">
+            <h1 class="section-title">ABOUT US</h1>
+            <h2 class="section-subtitle">Our Coffee Philosophy</h2>
+        </div>
+        <div class="about-row">
+            <div class="about-img">
+                <img src="https://i.pinimg.com/1200x/cc/96/d9/cc96d9199b9690d76fa1990f20cadf89.jpg" alt="">
+            </div>
+
+            <div class="about-content">
+                <h2>What makes our coffee special???</h2>
+                <p>We serve freshly brewed coffee crafted from premium, ethically sourced beans collected from the world’s finest coffee-growing regions. Each batch is carefully selected and roasted to perfection, bringing out rich flavors, deep aromas, and a smooth, satisfying finish.</p> <br>  
+                <p> Our expert brewing techniques ensure that every cup captures the true essence of the beans, delivering a balanced and memorable taste experience. From the first sip to the last, our coffee reflects quality, passion, and a commitment to excellence—making every moment you spend with us truly special.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- menu section starts  -->
+
+<section class="menu" id="menu">
+    <div class="container">
+        <div class="section-header">
+            <h1 class="section-title">OUR MENU</h1>
+            <h2 class="section-subtitle">Signature Coffee Blends</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://thumbs.dreamstime.com/b/steaming-white-coffee-mug-delicate-heart-shaped-latte-art-sits-rustic-dark-wooden-table-accompanied-cozy-knitted-422474765.jpg?w=576" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title">Espresso Elegance</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">
+                        <div class="menu-price">$11.99</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://images.ctfassets.net/0e6jqcgsrcye/6Dnzkf1ylG7IxDRG9Ez1Ia/0db4f0be1ff6199ae89afa4a0ae26687/How_to_make_a_perfect_cappuccino_at_home.jpg" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title">Cappuccino</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">
+                        <div class="menu-price">$15.09</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://images.unsplash.com/photo-1738603567937-76b3252f9da5?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title">Latte Coffee</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">
+                        <div class="menu-price">$13.49</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://thumbs.dreamstime.com/b/steaming-cup-hot-chocolate-dark-pieces-cocoa-powder-background-cozy-winter-beverage-concept-ai-generated-334148757.jpg?w=576" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title">Mocha Magic</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">   
+                        <div class="menu-price">$14.29</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://www.metropolisindia.com/upgrade/blog/upload/25/07/benefits-of-black-coffee1753454920.webp" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title">Americano</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">
+                        <div class="menu-price">$12.19</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>   
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://images.unsplash.com/photo-1620360289812-0abdae69d6d2?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title">Cold Brew</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">
+                        <div class="menu-price">$13.89</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+        <p id="no-result" style="text-align:center; color:white; display:none; margin-top:20px;">
+            No item found ☕ </p>
+        <div class="section-header">
+            <h1 class="section-title"></h1>
+            <h2 class="section-subtitle">Sweet Pairings for Every Brew</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-img">
+                    <img src="https://i.pinimg.com/736x/28/06/ca/2806ca8baf5b69370a75f6388be890b6.jpg" alt=""> 
+                </div>
+                <div class="menu-info">
+                    <h3 class="menu-title"> Chocolate Chip Muffin</h3>
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <div class="menu-footer">
+                        <div class="menu-price">$4.99</div>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/736x/36/a6/8b/36a68b9185dc66f321403d5f02733413.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Crimson Velvet Treat</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$4.15</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/736x/28/cf/24/28cf24fdaf706bf94c40c0dfd36e3d7b.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Flaky Delight Croissant</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$5.19</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/1200x/c8/f8/d1/c8f8d12f85c2a51eaef3587fd0356ebb.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Almond Crisp Biscuits</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$2.95</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/736x/f2/48/15/f248150405d3f8056782d1a2cc16e3e9.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Butter Bliss Biscuits ⭐</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$4.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/1200x/61/5e/a8/615ea8a0dd6b453f79c3bbc4fbdcfa7a.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Nutty Bliss Biscuits</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$4.54</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/736x/ed/a0/45/eda0452669c7ebb330959bed984820e5.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Molten Chocolate Cookies</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$4.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/736x/06/37/da/0637dadbd1c141d7db45f319bb661a3c.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Hazelnut Heaven Cupcake</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$5.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="https://i.pinimg.com/736x/b8/97/af/b897af7d28f117b32f99035f4ac7241b.jpg" alt=""> 
+                    </div>
+                    <div class="menu-info">
+                        <h3 class="menu-title">Choco Lava Delight</h3>
+                        <div class="quantity-box">
+                            <button class="qty-btn minus">-</button>
+                            <span class="qty">0</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="menu-footer">
+                            <div class="menu-price">$6.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+
+        <section class="order-section" id="order">
+            <div class="order-box">
+
+                <h2>Your Order ☕</h2>
+
+                <!-- Table number -->
+                <input type="text" id="table-number" placeholder="Enter Table Number">
+
+                <!-- Order items -->
+                <div id="order-list"></div>
+
+                <!-- Total -->
+                <h3>Total: ₹<span id="total">0</span></h3>
+
+                <button class="btn" id="place-order">Place Order</button>
+
+            </div>
+        </section>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+
+    <div class="container">
+        <div class="section-header">
+            <h1 class="section-title">CONTACT US</h1>
+            <h2 class="section-subtitle">We'd Love to Hear from You</h2>
+        </div>  
+
+        <div class="contact-row">
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243647.25176871577!2d78.40804555!3d17.4123487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99daeaebd2c7%3A0xae93b78392bafbc2!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1774505347970!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <form class="contact-form">
+                <h3>GET IN TOUCH</h3>
+
+                <div class="inputBox">
+                    <span class="fas fa-user"></span>
+                    <input type="text" placeholder=" Your Name">
+                </div>
+
+                <div class="inputBox">
+                    <span class="fas fa-envelope"></span>
+                    <input type="email" placeholder=" Your Email">
+                </div>
+
+                <div class="inputBox">
+                    <span class="fas fa-phone"></span>
+                    <input type="number" placeholder=" Your Phone Number">
+                </div>
+
+                <input type="submit" value="Contact Now" class="btn">
+            </form>
+        </div>
+
+    </div>
+
+</section>
+<section class="gallery" id="gallery">
+    <div class="container">
+
+        <div class="section-header">
+            <h1 class="section-title">OUR GALLERY</h1>
+            <h2 class="section-subtitle">Moments from Our Cafe</h2>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/30/7b/73/307b738addf355797a738c6c9c7daccf.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/81/99/d0/8199d07c243425bf0847d5bc92a81f10.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/a9/21/3f/a9213f3ffee2d7d838285098cf6de0a3.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/49/c7/e1/49c7e16330bfc0795699b3b52a9cb2e9.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/c1/d0/d5/c1d0d56a0bdf7238d7a64edb84aacdce.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/1200x/22/f0/03/22f003bc4f6084f572fcb81edc409327.jpg" alt="">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/1200x/53/ec/f1/53ecf1de7c0f8fffc9540bffe0f89ca4.jpg" alt="">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/1200x/b3/21/e7/b321e75071d565cf6a0a48ca18e695e6.jpg" alt="">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/3a/77/a6/3a77a651a7f37bd5dca4ba7070465ab4.jpg" alt="">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://plus.unsplash.com/premium_photo-1669687924859-f04cf02a12c0?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/1200x/e8/a5/cc/e8a5cc4a1e9dda66b49fa4577e0a7922.jpg" alt="">
+                </div>
+            </div>
+            <div class="gallery-card">
+                <div class="gallery-img">
+                    <img src="https://i.pinimg.com/736x/07/44/07/074407ca8a02971c645cbf0067da32ff.jpg" alt="">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3> HiddenBrew</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#"> Coffee Blends</a></li>
+                    <li><a href="#"> Brewing Guides</a></li>
+                    <li><a href="#"> Sustainability</a></li>
+                    <li><a href="#"> Wholesale</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3> Contact Us</h3>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Coffee Street, Brew City</li>
+                    <li><i class="fa-solid fa-phone"></i>(555) 123-4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@hiddenbrew.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Hours: Mon-Sun 7AM-8PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; Created By Rasineni Charishma | All rights reserved.
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
